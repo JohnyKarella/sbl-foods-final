@@ -562,7 +562,7 @@ html.motion .phero.is-ready :is(.phero__badge, .phero__seal) {
     display: block;
     overflow: hidden;
     isolation: isolate;
-    min-height: clamp(220px, 28vw, 340px);
+    min-height: clamp(150px, 16vw, 210px);
 }
 
 .nextch__media {
@@ -599,7 +599,7 @@ html.motion .phero.is-ready :is(.phero__badge, .phero__seal) {
     align-items: end;
     gap: 0.5rem 1rem;
     min-height: inherit;
-    padding-block: clamp(2rem, 4vw, 3rem);
+    padding-block: clamp(1.5rem, 2.5vw, 2rem);
 }
 
 .nextch__kicker {
@@ -611,7 +611,7 @@ html.motion .phero.is-ready :is(.phero__badge, .phero__seal) {
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--gold-300);
-    margin-top: 170px;
+    margin-top: 0;
 }
 
 .nextch__title {
@@ -4743,11 +4743,11 @@ ul.pc__sizes li {
 
 @media (max-width: 560px) {
     .nextch__link {
-        min-height: clamp(260px, 34vw, 420px);
+        min-height: clamp(180px, 30vw, 240px);
     }
     .nextch__inner {
         grid-template-columns: minmax(0, 1fr) auto;
-        padding-block: clamp(2.5rem, 5vw, 4rem);
+        padding-block: clamp(1.5rem, 4vw, 2.5rem);
     }
     .nextch__kicker {
         grid-column: 1 / -1;
